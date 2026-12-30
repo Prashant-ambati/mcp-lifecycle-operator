@@ -72,3 +72,15 @@ podAnnotations: {}
 
 # -- Labels to add to controller manager pods
 podLabels: {}
+
+serviceMonitor:
+  enabled: false
+  # Supply the CA and server name for your metrics serving certificate.
+  tlsConfig: {}
+
+networkPolicy:
+  enabled: false
+
+podDisruptionBudget:
+  enabled: false
+  minAvailable: 1
